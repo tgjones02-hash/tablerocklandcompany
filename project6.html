@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html data-project-page="1" data-ready="0" lang="en">
+<head><style>html[data-ready='0']{visibility:hidden}</style><noscript><style>html{visibility:visible!important}</style></noscript>
+<meta charset="utf-8"/><style>html.hydrating body{visibility:hidden}</style><script>document.documentElement.classList.add('hydrating');</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+
+<meta name="color-scheme" content="light dark"/>
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2"/>
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0f1a"/>
+<link rel="canonical" href="/project6.html"/>
+<meta property="og:url" content="/project6.html"/>
+<meta property="og:site_name" content="Table Rock Land Company" data-bind-attr="content:identity.brandName"/>
+<meta property="og:image:alt" content="Table Rock Land Company" data-bind-attr="content:computed.pageTitle"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="" data-bind-attr="content:computed.pageTitle"/>
+<meta name="twitter:description" content="" data-bind-attr="content:computed.pageMetaDescription"/>
+<meta name="twitter:image" content="assets/img/hero.jpg"/>
+
+<title data-bind="computed.pageTitle">Deal Example | Table Rock Land Company</title>
+<meta content="Deal example from Table Rock Land Company." data-bind-attr="content:computed.pageMetaDescription" name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Deal Example | Table Rock Land Company" data-bind-attr="content:computed.pageTitle" property="og:title"/>
+<meta content="Deal example from Table Rock Land Company." data-bind-attr="content:computed.pageMetaDescription" property="og:description"/>
+<meta content="assets/img/hero.jpg" property="og:image"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="image" fetchpriority="high" href="assets/img/hero.jpg" rel="preload"/>
+<link href="assets/css/styles.css" rel="stylesheet"/>
+  <script defer="defer" src="assets/js/switchboard.js"></script>
+  <script defer="defer" src="assets/js/site-inputs.js"></script></head>
+<body>
+<a class="skip-link" data-bind="ui.a11y.skipToContent" href="#main"></a>
+<header class="header" role="banner">
+<div class="container">
+<div class="header__inner">
+<a aria-label="Table Rock Land Company" class="brand" data-bind-attr="aria-label:identity.brandName" href="index.html"><img alt="Table Rock Land Company" class="brand__logo" data-bind-attr="alt:identity.brandName" height="40" src="assets/img/logo.svg" width="40"/><span class="brand__text" data-bind="identity.brandName"></span></a>
+<nav aria-label="Primary" class="nav" data-bind-attr="aria-label:ui.a11y.primaryNavLabel"><a class="" data-bind="ui.nav.home" href="index.html"></a>
+<a class="" data-bind="ui.nav.services" href="services.html"></a>
+<a class="" data-bind="ui.cta.backToProjects" href="projects.html"></a>
+<a class="" data-bind="ui.nav.about" href="about.html"></a>
+<a class="" data-bind="computed.navPricingLabel" data-bind-attr="href:computed.pricingHref" href="pricing.html"></a>
+<a class="" data-bind="ui.nav.client" href="client.html"></a>
+<a class="" data-bind="ui.nav.contact" href="contact.html"></a>
+</nav>
+<div class="header__right">
+<a aria-label="Call 281-220-9352" class="phone-bubble" data-bind-attr="href:computed.telHref; aria-label:computed.callLabel" href="tel:+12812209352">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6.6 10.8c1.5 2.9 3.7 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V21c0 .6-.4 1-1 1C10.3 22 2 13.7 2 3c0-.6.4-1 1-1h3.9c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z" fill="currentColor"></path></svg><span data-bind="ui.cta.callPrefix"></span>
+</a>
+<a class="btn btn--primary" data-bind="ui.cta.clientHubLabel" href="client.html"></a>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Menu" class="hamburger" data-bind-attr="aria-label:ui.a11y.menuLabel" id="menuBtn" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16v2H4V7zm0 6h16v2H4v-2zm0 6h16v2H4v-2z" fill="currentColor"></path></svg>
+</button>
+</div>
+</div>
+</div>
+<div class="mobile-panel hidden" data-open="false" id="mobileMenu"><a data-bind="ui.nav.about" href="about.html"></a>
+<a data-bind="ui.nav.services" href="services.html"></a>
+<a data-bind="ui.nav.projects" href="projects.html"></a>
+<a data-bind="computed.navPricingLabel" data-bind-attr="href:computed.pricingHref" href="pricing.html"></a>
+<a data-bind="ui.nav.contact" href="contact.html"></a>
+<a data-bind="ui.cta.clientHubLabel" href="client.html"></a></div>
+</header>
+<main id="main">
+<section class="section" id="project">
+<div class="container">
+<p class="kicker" data-bind="computed.projectDetailKicker"></p>
+<h1 data-bind="projects.5.title"></h1>
+<p class="lead" data-bind="projects.5.tagline"></p>
+<div class="cta-row" style="margin-top: var(--space-3);">
+<a class="btn btn--primary" data-bind="ui.cta.primaryEmail" href="contact.html#contact"></a>
+<a class="btn btn--ghost" data-bind="ui.cta.backToProjects" href="projects.html"></a>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="hr"></div>
+<section class="section">
+<div class="container">
+<div class="grid">
+<div class="card pad">
+<h2 data-bind="projects.5.goalHeading"></h2>
+<p class="lead" data-bind="projects.5.goal"></p>
+</div>
+
+<div class="grid grid-2 project-media-grid">
+<div class="card project-media">
+<img alt="Project photo A" decoding="async" loading="lazy" src="assets/img/project-a-6.jpg"/>
+</div>
+<div class="card project-media">
+<img alt="Project photo B" decoding="async" loading="lazy" src="assets/img/project-b-6.jpg"/>
+</div>
+</div>
+
+<div class="grid grid-2">
+<div class="card pad">
+<h3 data-bind="projects.5.includedHeading"></h3>
+<ul class="checklist">
+  <li data-bind="projects.5.included.0" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.included.1" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.included.2" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.included.3" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.included.4" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.included.5" data-hide-if-empty="1"></li>
+</ul>
+</div>
+
+<div class="card pad">
+<h3 data-bind="projects.5.notesHeading"></h3>
+<p class="lead" data-bind="projects.5.notesLead" data-hide-if-empty="1"></p>
+<ul class="bullets">
+  <li data-bind="projects.5.notes.0" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.notes.1" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.notes.2" data-hide-if-empty="1"></li>
+  <li data-bind="projects.5.notes.3" data-hide-if-empty="1"></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="card pad" style="margin-top:18px;">
+<h2 data-bind="ui.projectDetail.ctaTitle"></h2>
+<p class="lead" data-bind="ui.projectDetail.ctaLead"></p>
+<div class="hero__cta">
+<a class="btn btn--primary" data-bind="ui.cta.primaryEmail" href="contact.html#contact"></a>
+<a class="btn btn--ghost" data-bind="ui.cta.secondaryCall" data-bind-attr="href:computed.telHref" href="#"></a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer" role="contentinfo">
+<div class="container">
+<div class="footer__grid">
+<div>
+<p class="kicker" data-bind="identity.brandName"></p>
+<p class="lead" data-bind="identity.nicheLine"></p>
+<p><strong data-bind="ui.footer.serviceAreaLabel"></strong> <span data-bind="identity.serviceArea"></span></p>
+<p><a data-bind="identity.phoneDisplay" data-bind-attr="href:computed.telHref" href="tel:+12812209352"></a></p>
+<small data-bind="computed.copyright"></small>
+</div>
+<div class="card card--flat padSm">
+<p class="kicker" data-bind="ui.footer.quickLinksLabel"></p>
+<p><a data-bind="ui.nav.home" href="index.html"></a></p>
+<p><a data-bind="ui.nav.services" href="services.html"></a></p>
+<p><a data-bind="ui.nav.contact" href="contact.html#contact"></a></p>
+
+</div>
+</div>
+</div>
+</footer>
+<script defer="defer" src="assets/js/main.js"></script></body>
+</html>
